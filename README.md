@@ -1,5 +1,5 @@
 # 💫 About Me:
- I'm currently working on **ChatWithPDF – an AI-powered PDF chatbot**<br><br> I'm looking to collaborate on **Python, Backend Development & AI projects**<br><br> I'm looking for help with **Generative AI, RAG & Machine Learning**<br><br> I'm currently learning **FastAPI, LLMs, RAG & AI integrations**<br><br>Ask me about **Python, Django, FastAPI & AI-powered applications**<br><br> Fun fact: **I love turning creative ideas into real-world applications!**
+ I'm currently working on **AutoHR – An End-to-End Agentic AI Recruitment & Screening Platform.**<br><br> Working on AI Agents, RAG-based applications, Resume Analysis, and AI-powered Candidate Screening.**<br><br> Currently exploring **LangGraph, LangChain, Generative AI, LLMs, and AI Agent Development.**<br><br> Interested in collaborating on **Python, Backend Development, and AI/ML projects.**<br><br>Ask me about ** Python, Django, FastAPI, Backend Development, and AI-powered applications.**<br><br> Fun fact: **I love turning creative ideas into real-world applications!**
 
 
 ## 🌐 Socials:
